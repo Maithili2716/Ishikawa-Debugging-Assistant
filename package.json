@@ -1,0 +1,15 @@
+{
+     "name": "ishikawa-debugging-assistant",
+     "version": "1.0.0",
+     "scripts": {
+          "client-install": "cd client && npm install",
+          "client-dev": "cd client && npm run dev",
+          "server-install": "pip install -r server/requirements.txt",
+          "server-dev": "cd server && uvicorn app.main:app --reload",
+          "dev": "concurrently \"npm run client-dev\" \"npm run server-dev\"",
+          "install-all": "npm install && npm run client-install && npm run server-install"
+     },
+     "devDependencies": {
+          "concurrently": "^8.2.0"
+     }
+}

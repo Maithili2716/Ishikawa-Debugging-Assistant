@@ -1,0 +1,19 @@
+# node
+node_modules/
+.npm/
+dist/
+dist-ssr/
+*.local
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# os
+.DS_Store
+.vscode/
+.idea/
